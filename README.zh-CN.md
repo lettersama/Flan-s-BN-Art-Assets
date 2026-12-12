@@ -2,7 +2,9 @@
 
 # Flan's BN Art Assets
 
-这里收录了 **Flan's BN** 的游戏内像素美术，附带支持简体中文、英语、日语、韩语和俄语的离线图鉴。
+[![在线浏览](.github/assets/browse-zh.svg)](https://lettersama.github.io/Flan-s-BN-Art-Assets/?lang=zh)
+
+这里收录了 **Flan's BN** 的游戏内像素美术，图鉴支持在线浏览和离线使用，提供简体中文、英语、日语、韩语和俄语五种语言。
 
 共 **4,808 张 PNG**、**8 份 Aseprite 原稿**和 **5 份演出数据**。我们从 8 个游戏场景和运行时加载逻辑追踪引用，对照 Unity 打包报告排除了无关实验素材。文件名和整张图集都保留了原样。
 
@@ -23,7 +25,7 @@ git clone https://github.com/lettersama/Flan-s-BN-Art-Assets.git
 
 ## 浏览像素图鉴
 
-用浏览器打开 `index.html` 就能离线浏览，无需安装 Unity。点击顶部的语言按钮切换语言，当前目录和筛选条件会保留。
+点击上方「在线浏览」即可打开图鉴。离线时，用浏览器打开解压后的 `index.html` 即可，无需安装 Unity。点击顶部的语言按钮切换语言，当前目录和筛选条件会保留。
 
 - 按 <kbd>D</kbd> 打开**快捷目录**。试试输入 `Ev163`，可以直接找到这场演出的布景。
 - 按 <kbd>/</kbd> 搜索卡牌、角色或文件名，五种语言都能搜。

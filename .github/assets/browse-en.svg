@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="184" height="40" viewBox="0 0 184 40" role="img" aria-label="Browse online">
+  <title>Browse online</title>
+  <rect width="184" height="40" rx="7" fill="#902733"/>
+  <g fill="none" stroke="#fff5e6" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="15" y="12" width="19" height="16" rx="2"/>
+    <path d="m15 25 6-6 5 5 3-3 5 5"/>
+    <path d="M159 25l10-10m-9 0h9v9"/>
+  </g>
+  <circle cx="28.5" cy="16.5" r="1.75" fill="#fff5e6"/>
+  <text x="97" y="20" dy=".35em" text-anchor="middle" fill="#fff" font-size="15" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', 'Yu Gothic', 'Malgun Gothic', sans-serif" font-weight="600">Browse online</text>
+</svg>

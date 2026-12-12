@@ -2,7 +2,9 @@
 
 # Flan's BN Art Assets
 
-Pixel art from **Flan's BN**, with an offline gallery in English, Simplified Chinese, Japanese, Korean and Russian.
+[![Browse online](.github/assets/browse-en.svg)](https://lettersama.github.io/Flan-s-BN-Art-Assets/?lang=en)
+
+Pixel art from **Flan's BN**, with an online and offline gallery in English, Simplified Chinese, Japanese, Korean and Russian.
 
 The collection includes **4,808 PNGs**, **8 Aseprite source files** and **5 sequence data files**. We traced references from eight game scenes and runtime loaders, checked them against the Unity build report and excluded unrelated experiments. Original file names and complete sprite sheets are preserved.
 
@@ -23,7 +25,7 @@ git clone https://github.com/lettersama/Flan-s-BN-Art-Assets.git
 
 ## Browse the gallery
 
-Open `index.html` in your browser. The gallery works offline without Unity. Use the buttons at the top to change languages without losing your place.
+Browse online with the button above, or open `index.html` from the extracted folder to work offline. Neither requires Unity. Use the buttons at the top to change languages without losing your place.
 
 - Press <kbd>D</kbd> to open the **Folder index**. Try `Ev163` to find the set pieces for that event.
 - Press <kbd>/</kbd> to search by card, character or file name in any of the five languages.
