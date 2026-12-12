@@ -1,6 +1,8 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Browse the pixel art of Flan's BN. Search 4,821 assets, explore scene folders and preview individual sprites in five languages.">
+<link rel="icon" type="image/png" href="07%20Battle%20and%20Effects/Player%20Card%20Effects/Other/LanternKite.png">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
 <title>Flan’s BN · 像素图鉴</title>
 <style>
@@ -58,8 +60,10 @@ kbd{font:12px var(--num);padding:2px 5px;border:1px solid #94837561;border-radiu
 'use strict';
 const $=id=>document.getElementById(id),data=JSON.parse($('data').textContent),all=data.items,picks=new Map(data.picks.map((p,i)=>[p,i])),size=60;
 const langs=['zh','en','ja','ko','ru'], langNames=['简体中文','English','日本語','한국어','Русский'], locales=['zh-CN','en','ja','ko','ru'];
-let L=1;
-try{L=langs.indexOf(localStorage.getItem('flan-gallery-language')||navigator.language.slice(0,2))}catch{}
+const requestedLanguage=new URLSearchParams(location.search).get('lang')?.toLowerCase().split('-')[0];
+let L=langs.indexOf(requestedLanguage);
+if(L<0)try{L=langs.indexOf(localStorage.getItem('flan-gallery-language'))}catch{}
+if(L<0)L=langs.indexOf(navigator.language.slice(0,2));
 if(L<0)L=1;
 function t(key,n){return data.ui[key][L].replace('{n}',n)}
 function label(s,i=L){return s.split(' / ').map(v=>data.labels[v]?.[i]||v).join(' / ')}
@@ -192,6 +196,11 @@ $('sub').onchange=()=>choose($('sub').value||currentCat());$('q').oninput=()=>re
 $('info').onclick=()=>$('about').showModal();$('done').onclick=()=>$('about').close();
 function translate(idx,save=true){
  L=idx;if(save)try{localStorage.setItem('flan-gallery-language',langs[L])}catch{}
+ if(save&&location.protocol!=='file:'){
+  const link=new URL(location.href);
+  link.searchParams.set('lang',langs[L]);
+  history.replaceState(history.state,'',link);
+ }
  document.documentElement.lang=locales[L];document.title="Flan's BN · "+t('title');
  document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));
  document.querySelectorAll('[data-a]').forEach(e=>e.setAttribute('aria-label',t(e.dataset.a)));
